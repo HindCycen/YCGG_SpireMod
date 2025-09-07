@@ -1,0 +1,19 @@
+{
+  "YoungGifted:GGStrike": {
+    "NAME": "打击",
+    "DESCRIPTION": "造成 !D! 点伤害。",
+    "UPGRADE_DESCRIPTION": "造成 !D! 点伤害。"
+  },
+
+  "YoungGifted:GGDefend": {
+    "NAME": "防御",
+    "DESCRIPTION": "获得 !B! 点格挡。",
+    "UPGRADE_DESCRIPTION": "获得 !B! 点格挡。"
+  },
+
+  "YoungGifted:WithSecondStrike": {
+    "NAME": "歪兮继击",
+    "DESCRIPTION": "造成 !D! 点伤害。如果这名敌人没有死亡，再造成 !M! 次。",
+    "UPGRADE_DESCRIPTION": "造成 !D! 点伤害。如果这名敌人没有死亡，再造成 !M! 次。"
+  }
+}

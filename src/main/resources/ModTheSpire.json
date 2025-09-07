@@ -1,0 +1,11 @@
+{
+  "modid": "YoungGifted",
+  "name": "YoungGifted",
+  "author_list": ["Atonal"],
+  "credits": "YoungGifted",
+  "description": "少年班的小杂鱼们。",
+  "version": "2.1.4",
+  "sts_version": "01-27-2020",
+  "mts_version": "3.16.0",
+  "dependencies": ["basemod", "stslib"]
+}

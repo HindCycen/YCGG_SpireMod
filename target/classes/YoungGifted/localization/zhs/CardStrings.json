@@ -1,0 +1,210 @@
+{
+  "YoungGifted:GGStrike": {
+    "NAME": "打击",
+    "DESCRIPTION": "造成 !D! 点伤害。",
+    "UPGRADE_DESCRIPTION": "造成 !D! 点伤害。"
+  },
+  "YoungGifted:GGDefend": {
+    "NAME": "防御",
+    "DESCRIPTION": "获得 !B! 点格挡。",
+    "UPGRADE_DESCRIPTION": "获得 !B! 点格挡。"
+  },
+  "YoungGifted:WithSecondStrike": {
+    "NAME": "歪兮继击",
+    "DESCRIPTION": "造成 !D! 点伤害。如果这名敌人没有死亡，再造成 !M! 次。",
+    "UPGRADE_DESCRIPTION": "造成 !D! 点伤害。如果这名敌人没有死亡，再造成 !M! 次。"
+  },
+  "YoungGifted:Naughty": {
+    "NAME": "Naughty",
+    "DESCRIPTION": " explain:单词 。 NL 获得 !B! 点格挡，给予 !M! 层 explain:虚弱 。",
+    "UPGRADE_DESCRIPTION": " explain:单词 。 NL 获得 !B! 点格挡，给予 !M! 层 explain:虚弱 。"
+  },
+  "YoungGifted:SmallDick": {
+    "NAME": "Small Dick",
+    "DESCRIPTION": " explain:单词 。 NL 给予 !M! 层 explain:希曼 。",
+    "UPGRADE_DESCRIPTION": " explain:单词 。 NL 给予 !M! 层 explain:希曼 。"
+  },
+  "YoungGifted:WipeOutSemen": {
+    "NAME": "擦除精液",
+    "DESCRIPTION": "获得 !B! 点 格挡 。 NL 如果对方身上有超过 !M! 层 explain:希曼 ，移除等量 *希曼 并获得 [B] 。",
+    "UPGRADE_DESCRIPTION": "获得 !B! 点 格挡 。 NL 如果对方身上有超过 !M! 层 explain:希曼 ，移除等量 *希曼 并获得 [W] 。"
+  },
+  "YoungGifted:DickStrike": {
+    "NAME": "寄寄打击",
+    "DESCRIPTION": "造成 !D! 点伤害。 NL 给予 !D! 层 explain:希曼 。 NL 抽 !M! 张牌。",
+    "UPGRADE_DESCRIPTION": "造成 !D! 点伤害。 NL 给予 !D! 层 explain:希曼 。 NL 抽 !M! 张牌。"
+  },
+  "YoungGifted:MotherFucker": {
+    "NAME": "Motherfucker",
+    "DESCRIPTION": " explain:单词 。 NL 获得 !B! 点 格挡 ， NL 造成 !D! 点伤害。",
+    "UPGRADE_DESCRIPTION": " explain:单词 。 NL 获得 !B! 点 格挡 ， NL 造成 !D! 点伤害。"
+  },
+  "YoungGifted:VOA": {
+    "NAME": "VOA",
+    "DESCRIPTION": " explain:并非单词 。 NL 所有拥有 explain:希曼 的敌人，失去等同于 *希曼 层数的生命。 消耗 。",
+    "UPGRADE_DESCRIPTION": " explain:并非单词 。 NL 所有拥有 explain:希曼 的敌人，失去等同于 *希曼 层数的生命。 消耗 。"
+  },
+  "YoungGifted:Royalty": {
+    "NAME": "忠诚",
+    "DESCRIPTION": "获得 !M! 点 explain:恩情 。",
+    "UPGRADE_DESCRIPTION": "获得 !M! 点 explain:恩情 。"
+  },
+  "YoungGifted:BigDick": {
+    "NAME": "Big Dick",
+    "DESCRIPTION": " explain:单词 。 NL 对随机敌人给予 !M! 点 explain:希曼 X次。",
+    "UPGRADE_DESCRIPTION": " explain:单词 。 NL 对随机敌人给予 !M! 点 explain:希曼 X次。"
+  },
+  "YoungGifted:ForgettingFavor": {
+    "NAME": "忘恩负义",
+    "DESCRIPTION": "获得 !M! 点 explain:恩情 。 NL 每回合开始时失去1点 *恩情 。",
+    "UPGRADE_DESCRIPTION": "获得 !M! 点 explain:恩情 。 NL 每回合开始时失去1点 *恩情 。"
+  },
+  "YoungGifted:ThatIsTrue": {
+    "NAME": "情况属实",
+    "DESCRIPTION": "获得20点 explain:恩情 。抽 !M! 张牌。 NL 获得 [B] [B] [B] 。 NL 在下回合死亡。 NL  消耗 。",
+    "UPGRADE_DESCRIPTION": " 保留 。 NL 获得20点 explain:恩情 。抽 !M! 张牌。 NL 获得 [W] [W] [W] 。 NL 在下回合死亡。 NL  消耗 。"
+  },
+  "YoungGifted:Shoot": {
+    "NAME": "射！！！",
+    "DESCRIPTION": "造成对方 explain:希曼 层数的伤害 !M! 次。",
+    "UPGRADE_DESCRIPTION": "造成对方 explain:希曼 层数的伤害 !M! 次。"
+  },
+  "YoungGifted:DickSuck": {
+    "NAME": "吸吸寄寄",
+    "DESCRIPTION": "获得 格挡 ，其数值等于所有敌人的 explain:希曼 层数之和。"
+  },
+  "YoungGifted:EveningStudy": {
+    "NAME": "晚自习",
+    "DESCRIPTION": " 不能被打出 。 NL  explain:保留 。"
+  },
+  "YoungGifted:Pretend": {
+    "NAME": "掩饰",
+    "DESCRIPTION": "获得 !B! 点 格挡 。 NL 将2张 *晚自习 加入你的手牌。",
+    "UPGRADE_DESCRIPTION": "获得 !B! 点 格挡 。 NL 将2张 *晚自习 加入你的手牌。"
+  },
+  "YoungGifted:Focus": {
+    "NAME": "聚焦",
+    "DESCRIPTION": "给予一名敌人99层 虚弱 和 易伤 。 NL  消耗 。",
+    "UPGRADE_DESCRIPTION": "给予一名敌人99层 虚弱 和 易伤 。 NL 使用此卡前会先破除敌方的 人工制品 。 NL  消耗 。"
+  },
+  "YoungGifted:Graduate": {
+    "NAME": "毕业",
+    "DESCRIPTION": " explain:泡沫 。 NL 立刻取得这场战斗的胜利。 NL 对心脏和觉醒者效果显著减弱。 NL 如果已经 explain:完成 毕业大戏，则获得一张 *暑假 。",
+    "UPGRADE_DESCRIPTION": " explain:泡沫 。 NL 立刻取得这场战斗的胜利。 NL 对心脏和觉醒者效果显著减弱。 NL 如果已经 explain:完成 毕业大戏，则获得一张 *暑假 。"
+  },
+  "YoungGifted:Magnet": {
+    "NAME": "磁铁",
+    "DESCRIPTION": " explain:泡沫 。 NL  explain:乱塞 铁斩波、钴斩波、镍斩波各一张。",
+    "UPGRADE_DESCRIPTION": " explain:泡沫 。 NL  explain:乱塞  升级 过的铁斩波、钴斩波、镍斩波各一张。"
+  },
+  "YoungGifted:FeWave": {
+    "NAME": "铁斩波",
+    "DESCRIPTION": "造成 !D! 点伤害。 NL 获得 !B! 点格挡。",
+    "UPGRADE_DESCRIPTION": "造成 !D! 点伤害。 NL 获得 !B! 点格挡。"
+  },
+  "YoungGifted:CoWave": {
+    "NAME": "钴斩波",
+    "DESCRIPTION": " explain:单词 。造成 !D! 点伤害。 NL 获得 !B! 点格挡。",
+    "UPGRADE_DESCRIPTION": "造成 !D! 点伤害。 NL 获得 !B! 点格挡。"
+  },
+  "YoungGifted:NiWave": {
+    "NAME": "镍斩波",
+    "DESCRIPTION": "获得 !M! 点 力量 与 敏捷 。 NL  消耗 。",
+    "UPGRADE_DESCRIPTION": "获得 !M! 点 力量 与 敏捷 。 NL  消耗 。"
+  },
+  "YoungGifted:GraduateShow": {
+    "NAME": "毕业大戏",
+    "DESCRIPTION": " explain:泡沫 。 explain:终章 。 NL  explain:喂给咔咔 2点生命、2点力量、2点敏捷、2点恩情。",
+    "UPGRADE_DESCRIPTION": " explain:泡沫 。 explain:终章 。 NL  explain:喂给咔咔 3点生命、3点力量、3点敏捷、2点恩情。"
+  },
+  "YoungGifted:FinalExamII": {
+    "NAME": "期末考试II",
+    "DESCRIPTION": " explain:泡沫 。 NL 向你的手牌中添加一张 *潦草急就+ 。 NL  explain:塞 一张 *毕业 。",
+    "UPGRADE_DESCRIPTION": " explain:泡沫 。 NL 向你的手牌中添加一张 *潦草急就+ 。 NL  explain:塞 一张 *毕业+ 。"
+  },
+  "YoungGifted:FinalExamI": {
+    "NAME": "期末考试I",
+    "DESCRIPTION": " explain:泡沫 。 NL 向你的手牌中添加一张 *潦草急就+ 。 NL  explain:塞 一张 *期中考试II 。",
+    "UPGRADE_DESCRIPTION": " explain:泡沫 。 NL 向你的手牌中添加一张 *潦草急就+ 。 NL  explain:塞 一张 *期中考试II+ 。"
+  },
+  "YoungGifted:Jumping": {
+    "NAME": "直升考试",
+    "DESCRIPTION": " explain:泡沫 。 explain:完成 50次 explain:单词 牌之后才能打出。 NL 对所有敌人造成 !D! 点伤害。 NL 塞一张 *期末考试II 。",
+    "UPGRADE_DESCRIPTION": "我只学过%d个单词！"
+  },
+  "YoungGifted:MightyClassmates": {
+    "NAME": "小杂鱼",
+    "DESCRIPTION": "获得2层 缓冲 与1层 无实体 。 NL  虚无 。 NL  消耗 。",
+    "UPGRADE_DESCRIPTION": "获得2层 缓冲 与1层 无实体 。 NL  消耗 。"
+  },
+  "YoungGifted:NiggerBook": {
+    "NAME": "文学鉴赏",
+    "DESCRIPTION": " explain:泡沫 。 NL  explain:完成  *期中考试II 之后才能打出。 NL  explain:喂给咔咔 1点力量。  NL explain:塞 1张 *小杂鱼 。",
+    "UPGRADE_DESCRIPTION": "你急什么？"
+  },
+  "YoungGifted:MightyEagle": {
+    "NAME": "小组配音",
+    "DESCRIPTION": " explain:泡沫 。 NL 对所有敌人造成 !D! 点伤害 !M! 次。 NL  explain:塞 一张 *文学鉴赏、选择演员 。"
+  },
+  "YoungGifted:WriteScript": {
+    "NAME": "写剧本",
+    "DESCRIPTION": " explain:泡沫 。 NL  explain:塞 一张 *潦草急就+ 。"
+  },
+  "YoungGifted:TalkWithTeachers": {
+    "NAME": "和老师们交流",
+    "DESCRIPTION": " explain:泡沫 。 NL  explain:塞 计算下注、磁铁、电动力学、写剧本各一张。",
+    "UPGRADE_DESCRIPTION": " explain:泡沫 。 NL  explain:塞  升级 过的计算下注、磁铁、电动力学、写剧本各一张。"
+  },
+  "YoungGifted:ClassmatesCrazy": {
+    "NAME": "同学们的拥护",
+    "DESCRIPTION": " explain:泡沫 。 explain:终章 。 NL  explain:喂给咔咔  !M! 点生命与 explain:恩情 。"
+  },
+  "YoungGifted:MiHoYo": {
+    "NAME": "偷玩崩铁",
+    "DESCRIPTION": "造成 !D! 点伤害。每打出一次，其基础伤害增加 !M! 。 消耗 。 NL 如果打出时已 explain:完成 选择演员、写剧本、直升考试，则 explain:泡沫 并 explain:塞 一张 *毕业大戏 。"
+  },
+  "YoungGifted:ChooseCharacter": {
+    "NAME": "选择演员",
+    "DESCRIPTION": " explain:泡沫 。 NL  explain:喂给咔咔 1点生命。"
+  },
+  "YoungGifted:MotherfkingFe3O4": {
+    "NAME": "处理手机事件",
+    "DESCRIPTION": " explain:泡沫 。 NL  explain:咔咔 失去所有 力量 与手段。 NL  explain:塞 和老师们交流、同学们的拥护各一张。"
+  },
+  "YoungGifted:BanEvenings": {
+    "NAME": "取消晚自习",
+    "DESCRIPTION": " 消耗 手中所有 *晚自习 。每 消耗 一张，获得 !B! 点 格挡 。"
+  },
+  "YoungGifted:WhereIsFe3O4": {
+    "NAME": "手机？看不见",
+    "DESCRIPTION": " explain:泡沫 。 explain:喂给咔咔 1点 explain:恩情 。 NL  explain:塞 一张 *处理手机事件 。",
+    "UPGRADE_DESCRIPTION": " explain:泡沫 。 explain:喂给咔咔 1点 explain:恩情 。 NL  explain:塞 一张 *处理手机事件 。 NL  *你说你敲它干什么呢？ "
+  },
+  "YoungGifted:EatPeople": {
+    "NAME": "是人我吃",
+    "DESCRIPTION": "造成 !D! 点伤害。 NL  斩杀 时，获得 !M! 点最大生命。 NL  消耗 。"
+  },
+  "YoungGifted:MidExamII": {
+    "NAME": "期中考试II",
+    "DESCRIPTION": " explain:泡沫 。 NL 向你的手牌中添加一张 *勤学精进+ 。 NL  explain:塞 一张 *直升考试 。",
+    "UPGRADE_DESCRIPTION": " explain:泡沫 。 NL 向你的手牌中添加一张 *勤学精进+ 。 NL  explain:塞 一张 *直升考试+ 。"
+  },
+  "YoungGifted:MidExamI": {
+    "NAME": "期中考试I",
+    "DESCRIPTION": " explain:泡沫 。 NL  explain:塞 一张 *勤学精进 。 NL  explain:塞 一张 *期末考试I 。",
+    "UPGRADE_DESCRIPTION": " explain:泡沫 。 NL  explain:塞 一张 *勤学精进+ 。 NL  explain:塞 一张 *期末考试I+ 。"
+  },
+  "YoungGifted:GiveWord": {
+    "NAME": "讲解单词",
+    "DESCRIPTION": " explain:泡沫 。 NL 随机 explain:塞 一张 explain:单词 牌。 NL  explain:塞 一张 *期中考试I 。"
+  },
+  "YoungGifted:Starter": {
+    "NAME": "开学",
+    "DESCRIPTION": " explain:泡沫 。 NL  explain:塞 手机？看不见、讲解单词、小组配音、偷玩崩铁各一张。",
+    "UPGRADE_DESCRIPTION": " explain:泡沫 。 NL  explain:塞 手机？看不见、讲解单词、小组配音、偷玩崩铁各一张。 NL  explain:咔咔 获得随机加成。"
+  },
+  "YoungGifted:Vacation": {
+    "NAME": "暑假",
+    "DESCRIPTION": " explain:泡沫 。 NL 清除对已 explain:完成 事件的记录。 NL  explain:单词 计数归零。 NL  explain:塞 一张开学。"
+  }
+}

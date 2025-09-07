@@ -1,0 +1,16 @@
+{
+  "WarlordEmblem:IceDragon": {
+    "NAME": "冰霜巨龙",
+    "FLAVOR": "",
+    "DESCRIPTIONS": [
+      "每3个回合，对所有敌人造成8点伤害，给予2层虚弱，所有敌人失去1点力量。  NL NL 协同- #y邪教徒头套 ：额外降低 #b1 点力量。"
+    ]
+  },
+  "YoungGifted:Cet4Book": {
+    "NAME": "黄色的咔咔头套",
+    "FLAVOR": "我们晏辰是这样的",
+    "DESCRIPTIONS": [
+      "在每场战斗开始时，获得 #b%d 点生命、 #b%d 点 力量 、 #b%d 点 敏捷 、 #b%d 点 #yexplain:恩情 。 #b咔咔不想看见你换四。 "
+    ]
+  }
+}
